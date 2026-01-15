@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth status:*)",
+      "Bash(cmd //c \"gh auth status\")",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth status)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth login --web --git-protocol https)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
